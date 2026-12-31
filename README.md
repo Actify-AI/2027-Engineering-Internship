@@ -139,7 +139,7 @@ Newest first. Each title links to the original posting, and a role may have clos
 | **Conagra** | [Engineering Internship](https://conagrabrands.wd1.myworkdayjobs.com/Careers_US/job/Russellville-Arkansas/Engineering-Internship_Req-040859) | Russellville, AR | Hybrid | Dec&nbsp;30 |
 | **High Companies** | [Engineering Tech Internship - Transportation (Summer 2027)](https://careers.high.net/us/en/job/HCUHCKUSENGIN007994EXTERNALENUS) | Lancaster, PA | — | Dec&nbsp;30 |
 | **Alta Environmental and Infrastructure** | [Intern](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?ccId=19000101_000001&cid=d000b7cf-7600-489b-a2ec-fafd3b866a82&jobId=578306&lang=en_US&source=IN) | Tempe, AZ | — | Dec&nbsp;30 |
-| **Terracon** | [Intern](https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3676) | Raleigh, NC +3 more | — | Dec&nbsp;30 |
+| **Terracon** | [Intern](https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3676) | Raleigh, NC +2 more | — | Dec&nbsp;30 |
 | ↳ | [Materials Intern](https://careers.terracon.com/job/-/-/37184/103816181680) | Lenexa, KS | — | Dec&nbsp;30 |
 | ↳ | [Environmental Summer Intern](https://careers.terracon.com/job/-/-/37184/103816165216) | Houston, TX | — | Dec&nbsp;30 |
 | ↳ | [Intern - Geotech Dept.](https://ibspjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3557) | Houston, TX | — | Dec&nbsp;30 |
@@ -282,7 +282,7 @@ Newest first. Each title links to the original posting, and a role may have clos
 | **Smiths Group** | [Customer Reliability Engineer Intern (PT)](https://jobs.smartrecruiters.com/SmithsGroup2/744000169175189-customer-reliability-engineer-intern-pt-) | Port Arthur, TX | — | Dec&nbsp;29 |
 | **Powell** | [Manufacturing Engineering Intern](https://www.linkedin.com/jobs/view/4504746658/) | Chicago, IL +1 more | — | Dec&nbsp;29 |
 | **WSP** | [Mechanical Engineering Intern - Summer 2027](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100613) | San Diego, CA +4 more | — | Dec&nbsp;29 |
-| ↳ | [Structural Engineering Intern- Summer 2027](https://www.linkedin.com/jobs/view/4483755754/) | Richmond, VA +3 more | — | Dec&nbsp;29 |
+| ↳ | [Structural Engineering Intern- Summer 2027](https://www.linkedin.com/jobs/view/4483755754/) | Richmond, VA +2 more | — | Dec&nbsp;29 |
 | **Pennoni** | [Civil Engineering Intern](https://myjobs.adp.com/pennoniexternalcareers/cx/job-details?reqId=5001245568406) | Warrington, FL | — | Dec&nbsp;29 |
 | **Mead & Hunt** | [Civil Engineering Intern](https://www.linkedin.com/jobs/view/4506241260/) | Bismarck, ND | — | Dec&nbsp;29 |
 | ↳ | [Airport Civil Engineering Intern](https://www.linkedin.com/jobs/view/4506245489/) | Seattle, WA | — | Dec&nbsp;29 |
@@ -490,7 +490,7 @@ Newest first. Each title links to the original posting, and a role may have clos
 | ↳ | [Structural Design Intern - Kiewit Nuclear Solutions (Summer 2027)](https://kiewitcareers.kiewit.com/job/Lenexa-Structural-Design-Intern-Kiewit-Nuclear-Solutions-%28Summer-2027%29-KS/1425394800/) | Lenexa, KS | — | Dec&nbsp;26 |
 | **Entegris** | [Manufacturing Engineer Intern](https://www.linkedin.com/jobs/view/4488616964/) | Bedford, MA | — | Dec&nbsp;26 |
 | ↳ | [Product Development Engineering Intern](https://www.linkedin.com/jobs/view/4490526278/) | Chaska, MN | — | Dec&nbsp;26 |
-| **RTM Engineering Consultants** | [Career Fair and Internship Application](https://www.linkedin.com/jobs/view/4499939336/) | Fort Collins, CO +9 more | — | Dec&nbsp;26 |
+| **RTM Engineering Consultants** | [Career Fair and Internship Application](https://www.linkedin.com/jobs/view/4499939336/) | Fort Collins, CO +5 more | — | Dec&nbsp;26 |
 | **Golden State Water** | [Engineering Assistant Intern (109.26)](https://phg.tbe.taleo.net/phg01/ats/careers/v2/viewRequisition?cws=51&org=ASWC&rid=2630) | Rancho Cordova, CA | — | Dec&nbsp;26 |
 | **BioSpace** | [2027 Summer Internship Program: Device Development Intern](https://www.linkedin.com/jobs/view/4506348068/) | Lexington, MA | Hybrid | Dec&nbsp;26 |
 | ↳ | [2027 Summer Internship Program: Process Engineer Intern](https://www.linkedin.com/jobs/view/4506328862/) | Brooklyn Park, MN | On Site | Dec&nbsp;26 |
@@ -512,7 +512,7 @@ Newest first. Each title links to the original posting, and a role may have clos
 | **Amentum** | [Quality Assurance Inspector Intern (Skillbridge)](https://pae.wd1.myworkdayjobs.com/amentum_careers/job/us-tx-el-paso/quality-assurance-inspector-intern--skillbridge-_r0178556) | El Paso, TX | — | Dec&nbsp;26 |
 | **Nidec Motors** | [Engineering Co-Op](https://nidec.wd1.myworkdayjobs.com/nidec/job/north-americausamissourist-louis---ccp-mo/engineering-co-op_r0019002) | St. Louis, MO | — | Dec&nbsp;26 |
 | **Trane Technologies** | [Electrical Engineering Intern](https://www.linkedin.com/jobs/view/4492124646/) | Minneapolis, MN | On Site | Dec&nbsp;25 |
-| **RTX** | [Mechanical Engineering Intern (Summer 2027)](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/us-fl-largo-382ss--7887-bryan-dairy-rd--bldg-100/mechanical-engineering-intern--summer-2027-_01892821) | LARGO-382SS \~ 7887 Bryan Dairy Rd. \~ BLDG 100 +2 more | On Site | Dec&nbsp;25 |
+| **RTX** | [Mechanical Engineering Intern (Summer 2027)](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/us-fl-largo-382ss--7887-bryan-dairy-rd--bldg-100/mechanical-engineering-intern--summer-2027-_01892821) | LARGO-382SS \~ 7887 Bryan Dairy Rd. \~ BLDG 100 +1 more | On Site | Dec&nbsp;25 |
 | **Leidos** | [Technical Intern](https://de.jobsyn.org/3c22517b613e49b3ad640fed0849ae815087) | Richmond, VA +1 more | — | Dec&nbsp;25 |
 | **Axon** | [2027 US Mechanical Engineering Internship](https://boards.greenhouse.io/axontalentcommunity/jobs/7978840003) | Arizona, AZ | Hybrid | Dec&nbsp;25 |
 | **Tesla** | [Internship, Equipment & Process Engineer, Chemical Mechanical Planarization, Terafab (Summer 2027)](https://www.tesla.com/careers/search/job/293404?source=Indeed) | Austin, TX | On Site | Dec&nbsp;25 |
@@ -538,7 +538,7 @@ Newest first. Each title links to the original posting, and a role may have clos
 | **BGE** | [HOUSTON - Public Works, Internship](https://www.linkedin.com/jobs/view/4504818997/) | Houston, TX +1 more | — | Dec&nbsp;25 |
 | ↳ | [HOUSTON - Roadway - Transportation, Internship](https://www.linkedin.com/jobs/view/4504873090/) | Houston, TX +1 more | — | Dec&nbsp;25 |
 | ↳ | [KATY - Structural Engineering - Transportation, Internship](https://www.linkedin.com/jobs/view/4504877013/) | Katy, TX +1 more | — | Dec&nbsp;25 |
-| **WSP** | [Civil Engineering Intern- Summer 2027](https://www.linkedin.com/jobs/view/4463545962/) | Dallas, TX +3 more | — | Dec&nbsp;25 |
+| **WSP** | [Civil Engineering Intern- Summer 2027](https://www.linkedin.com/jobs/view/4463545962/) | Dallas, TX +2 more | — | Dec&nbsp;25 |
 | **Invenergy** | [Intern, Electrical Engineering (Thermal)](https://invenergyllc.wd1.myworkdayjobs.com/invenergyllc/job/Chicago-IL/Intern--Electrical-Engineering--Thermal-_R11535) | Chicago, IL | — | Dec&nbsp;25 |
 | **McKinstry** | [Construction Project Engineer Intern](https://jobs.jobvite.com/mckinstry/job/omvYAfw9) | Tulsa, OK +2 more | — | Dec&nbsp;25 |
 | **Oates Associates** | [Internship - Engineering](https://oatesassociates.aaimtrack.com/jobs/1347235-127243.html) | Saint Charles, MO | Hybrid | Dec&nbsp;25 |
@@ -884,7 +884,7 @@ Newest first. Each title links to the original posting, and a role may have clos
 | ↳ | [2027 Summer Internship Program: Manufacturing Sciences & Analytical Technology (MSAT) Downstream](https://www.linkedin.com/jobs/view/4506148207/) | Lexington, MA | On Site | Dec&nbsp;24 |
 | ↳ | [2027 Summer Internship Program: Manufacturing Science & Analytical Technology Intern](https://www.linkedin.com/jobs/view/4506133852/) | Social Circle, GA | On Site | Dec&nbsp;24 |
 | **Parkland** | [Intern - Engineering](https://www.linkedin.com/jobs/view/4504192041/) | Westville, NJ | — | Dec&nbsp;24 |
-| **Westwood Professional Services** | [Site Design Engineering Intern](https://www.linkedin.com/jobs/view/4462495094/) | Fort Worth, TX +2 more | — | Dec&nbsp;24 |
+| **Westwood Professional Services** | [Site Design Engineering Intern](https://www.linkedin.com/jobs/view/4462495094/) | Fort Worth, TX | — | Dec&nbsp;24 |
 | **Varda Space Industries** | [Manufacturing Engineering Internship - Summer 2027](https://www.linkedin.com/jobs/view/4506189256/) | El Segundo, CA | On Site | Dec&nbsp;24 |
 | ↳ | [Vehicle Integration & Test Internship - Summer 2027](https://www.linkedin.com/jobs/view/4506190197/) | El Segundo, CA | On Site | Dec&nbsp;24 |
 | ↳ | [Vehicle Integration & Test Internship - Spring 2027](https://www.linkedin.com/jobs/view/4506177954/) | El Segundo, CA | On Site | Dec&nbsp;24 |
